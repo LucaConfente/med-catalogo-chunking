@@ -477,35 +477,35 @@ def gerar_orcamentos_exemplo(chunks):
 # ══════════════════════════════════════════════════════════════════
 
 if __name__ == "__main__":
-    pasta    = os.path.dirname(os.path.abspath(__file__))
-    csv_path = os.path.join(pasta, "Catalogo-Produtos.csv")
+    RAIZ     = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    csv_path = os.path.join(RAIZ, "dados",      "Catalogo-Produtos.csv")
 
     if not os.path.exists(csv_path):
         print("❌ Arquivo Catalogo-Produtos.csv não encontrado!")
         exit(1)
 
-    # ── 1. Gerar chunks ─────────────────────────────────────────
+    # ── 1. Gerar chunks ──────────────────────────────────────
     print("⏳ Gerando chunks semânticos...")
     chunks = gerar_chunks(csv_path)
 
-    json_chunks = os.path.join(pasta, "chunks_catalogo.json")
+    json_chunks = os.path.join(RAIZ, "dados", "chunks_catalogo.json")
     with open(json_chunks, "w", encoding="utf-8") as f:
         json.dump(chunks, f, ensure_ascii=False, indent=2)
     print(f"✅ {len(chunks)} chunks salvos em: {json_chunks}")
 
-    # ── 2. Gerar orçamentos de exemplo ──────────────────────────
+    # ── 2. Gerar orçamentos de exemplo ───────────────────────
     print("\n⏳ Gerando orçamentos de exemplo...")
     orcamentos = gerar_orcamentos_exemplo(chunks)
 
-    json_orc = os.path.join(pasta, "orcamento_exemplo.json")
+    json_orc = os.path.join(RAIZ, "dados", "orcamento_exemplo.json")
     with open(json_orc, "w", encoding="utf-8") as f:
         json.dump(orcamentos, f, ensure_ascii=False, indent=2)
     print(f"✅ Orçamentos salvos em: {json_orc}")
 
-    # ── Resumo rápido ────────────────────────────────────────────
+    # ── Resumo ───────────────────────────────────────────────
     print("\n📊 Resumo dos orçamentos:")
     for msg, dados in orcamentos.items():
-        total = dados["total"]
+        total       = dados["total"]
         encontrados = sum(1 for i in dados["itens"] if "erro" not in i)
         total_itens = len(dados["itens"])
-        print(f"  {msg}: {encontrados}/{total_itens} produtos encontrados | Total: R$ {total:.2f}")
+        print(f"  {msg}: {encontrados}/{total_itens} produtos | Total: R$ {total:.2f}")

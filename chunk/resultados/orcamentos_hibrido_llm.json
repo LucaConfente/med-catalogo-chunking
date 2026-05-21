@@ -1,0 +1,211 @@
+{
+  "por_nome": {
+    "cliente": {
+      "tipo": "PJ",
+      "uf": "RJ"
+    },
+    "itens": [
+      {
+        "produto": "ACICLOVIR",
+        "apresentacao": "ACICLOVIR 200MG COM BLX25",
+        "codigo_sap": "1006459",
+        "principio_ativo": "ACICLOVIR",
+        "quantidade": 10,
+        "preco_unitario": 97.19,
+        "preco_total": 971.9,
+        "confianca": "alta",
+        "justificativa": "O produto corresponde exatamente à apresentação (200MG COM BLX25) e princípio do pedido."
+      },
+      {
+        "produto": "ALENIA",
+        "apresentacao": "ALENIA 12/400MCG POINAL CAP FRX60+INAL",
+        "codigo_sap": "1002220",
+        "principio_ativo": "BUDESONIDA; FUMARATO DE FORMOTEROL",
+        "quantidade": 10,
+        "preco_unitario": 119.18,
+        "preco_total": 1191.8,
+        "confianca": "alta",
+        "justificativa": "O candidato 1 tem a apresentação exata do pedido e o maior score de correspondência."
+      },
+      {
+        "produto": "BIOMAG",
+        "apresentacao": "BIOMAG 15MG CAP BLX30 (B2)",
+        "codigo_sap": "1002589",
+        "principio_ativo": "CLORIDRATO DE SIBUTRAMINA",
+        "quantidade": 10,
+        "preco_unitario": 37.08,
+        "preco_total": 370.8,
+        "confianca": "alta",
+        "justificativa": "O Candidato 1 corresponde exatamente à dosagem, apresentação e código da linha do pedido."
+      },
+      {
+        "produto": "CLORIDRATO DE CIPROFLOXACINO",
+        "apresentacao": "CLOR CIPROFLOXACINO 500MG BLX14",
+        "codigo_sap": "1004548",
+        "principio_ativo": "CLORIDRATO DE CIPROFLOXACINO MONOIDRATADO",
+        "quantidade": 1,
+        "preco_unitario": 45.93,
+        "preco_total": 45.93,
+        "confianca": "baixa",
+        "justificativa": "fallback: melhor candidato híbrido"
+      }
+    ],
+    "total": 2580.43,
+    "prompts_usados": [
+      {
+        "linha": "10x ACICLOVIR 200MG COM BLX25",
+        "prompt": "Você é um assistente especializado em farmácia e medicamentos.\nSua única função é identificar o produto correto em um pedido e extrair a quantidade.\n\n## LINHA DO PEDIDO\n\"10x ACICLOVIR 200MG COM BLX25\"\n\n## CANDIDATOS ENCONTRADOS PELA BUSCA\nCandidato 1:\n  Código SAP   : 1006459\n  Produto      : ACICLOVIR\n  Apresentação : ACICLOVIR 200MG COM BLX25\n  Princípio    : ACICLOVIR\n  Score híbrido: 0.687 (estrut=0.650 / tfidf=0.775)\n\nCandidato 2:\n  Código SAP   : 1005119\n  Produto      : ACICLOVIR\n  Apresentação : ACICLOVIR 200MG COM BLX25\n  Princípio    : ACICLOVIR\n  Score híbrido: 0.687 (estrut=0.650 / tfidf=0.773)\n\nCandidato 3:\n  Código SAP   : 1006449\n  Produto      : ACICLOVIR\n  Apresentação : ACICLOVIR 50MG CREM BGX10G\n  Princípio    : ACICLOVIR\n  Score híbrido: 0.663 (estrut=0.650 / tfidf=0.695)\n\n## REGRAS\n1. Escolha o candidato que melhor corresponde à linha do pedido\n2. Se nenhum candidato for adequado, use null para o código\n3. A quantidade deve ser um número inteiro (padrão 1 se não informada)\n4. A justificativa deve ser curta (máximo 15 palavras)\n5. Responda APENAS com o JSON abaixo, sem explicações, sem markdown\n\n## FORMATO DE RESPOSTA (JSON puro, sem ```):\n{\n  \"codigo\": \"XXXXXXX\",\n  \"nome_produto\": \"NOME DO PRODUTO\",\n  \"quantidade\": 0,\n  \"confianca\": \"alta|media|baixa\",\n  \"justificativa\": \"motivo da escolha em poucas palavras\"\n}"
+      },
+      {
+        "linha": "10x ALENIA 12/400MCG POINAL CAP FRX60+INAL",
+        "prompt": "Você é um assistente especializado em farmácia e medicamentos.\nSua única função é identificar o produto correto em um pedido e extrair a quantidade.\n\n## LINHA DO PEDIDO\n\"10x ALENIA 12/400MCG POINAL CAP FRX60+INAL\"\n\n## CANDIDATOS ENCONTRADOS PELA BUSCA\nCandidato 1:\n  Código SAP   : 1002220\n  Produto      : ALENIA\n  Apresentação : ALENIA 12/400MCG POINAL CAP FRX60+INAL\n  Princípio    : BUDESONIDA; FUMARATO DE FORMOTEROL\n  Score híbrido: 0.599 (estrut=0.650 / tfidf=0.481)\n\nCandidato 2:\n  Código SAP   : 1006409\n  Produto      : ALENIA\n  Apresentação : ALENIA 12/400MCG POINAL CAP FRX60 REF (LIC)\n  Princípio    : BUDESONIDA; FUMARATO DE FORMOTEROL\n  Score híbrido: 0.584 (estrut=0.650 / tfidf=0.432)\n\nCandidato 3:\n  Código SAP   : 1006410\n  Produto      : ALENIA\n  Apresentação : ALENIA 12/400MCG POINAL CAP FRX60 REF\n  Princípio    : BUDESONIDA; FUMARATO DE FORMOTEROL\n  Score híbrido: 0.584 (estrut=0.650 / tfidf=0.432)\n\n## REGRAS\n1. Escolha o candidato que melhor corresponde à linha do pedido\n2. Se nenhum candidato for adequado, use null para o código\n3. A quantidade deve ser um número inteiro (padrão 1 se não informada)\n4. A justificativa deve ser curta (máximo 15 palavras)\n5. Responda APENAS com o JSON abaixo, sem explicações, sem markdown\n\n## FORMATO DE RESPOSTA (JSON puro, sem ```):\n{\n  \"codigo\": \"XXXXXXX\",\n  \"nome_produto\": \"NOME DO PRODUTO\",\n  \"quantidade\": 0,\n  \"confianca\": \"alta|media|baixa\",\n  \"justificativa\": \"motivo da escolha em poucas palavras\"\n}"
+      },
+      {
+        "linha": "10x BIOMAG 15MG CAP BLX30 (B2)",
+        "prompt": "Você é um assistente especializado em farmácia e medicamentos.\nSua única função é identificar o produto correto em um pedido e extrair a quantidade.\n\n## LINHA DO PEDIDO\n\"10x BIOMAG 15MG CAP BLX30 (B2)\"\n\n## CANDIDATOS ENCONTRADOS PELA BUSCA\nCandidato 1:\n  Código SAP   : 1002589\n  Produto      : BIOMAG\n  Apresentação : BIOMAG 15MG CAP BLX30 (B2)\n  Princípio    : CLORIDRATO DE SIBUTRAMINA\n  Score híbrido: 0.623 (estrut=0.650 / tfidf=0.561)\n\nCandidato 2:\n  Código SAP   : 1005440\n  Produto      : BIOMAG\n  Apresentação : BIOMAG 15MG CAP BLX60 (B2)\n  Princípio    : CLORIDRATO DE SIBUTRAMINA\n  Score híbrido: 0.616 (estrut=0.650 / tfidf=0.536)\n\nCandidato 3:\n  Código SAP   : 1002588\n  Produto      : BIOMAG\n  Apresentação : BIOMAG 10MG CAP BLX30 (B2)\n  Princípio    : CLORIDRATO DE SIBUTRAMINA\n  Score híbrido: 0.596 (estrut=0.650 / tfidf=0.469)\n\n## REGRAS\n1. Escolha o candidato que melhor corresponde à linha do pedido\n2. Se nenhum candidato for adequado, use null para o código\n3. A quantidade deve ser um número inteiro (padrão 1 se não informada)\n4. A justificativa deve ser curta (máximo 15 palavras)\n5. Responda APENAS com o JSON abaixo, sem explicações, sem markdown\n\n## FORMATO DE RESPOSTA (JSON puro, sem ```):\n{\n  \"codigo\": \"XXXXXXX\",\n  \"nome_produto\": \"NOME DO PRODUTO\",\n  \"quantidade\": 0,\n  \"confianca\": \"alta|media|baixa\",\n  \"justificativa\": \"motivo da escolha em poucas palavras\"\n}"
+      },
+      {
+        "linha": "JoseFarmacia - Rio de Janeiro - RJ",
+        "prompt": "Você é um assistente especializado em farmácia e medicamentos.\nSua única função é identificar o produto correto em um pedido e extrair a quantidade.\n\n## LINHA DO PEDIDO\n\"JoseFarmacia - Rio de Janeiro - RJ\"\n\n## CANDIDATOS ENCONTRADOS PELA BUSCA\nCandidato 1:\n  Código SAP   : 1004548\n  Produto      : CLORIDRATO DE CIPROFLOXACINO\n  Apresentação : CLOR CIPROFLOXACINO 500MG BLX14\n  Princípio    : CLORIDRATO DE CIPROFLOXACINO MONOIDRATADO\n  Score híbrido: 0.091 (estrut=0.130 / tfidf=0.000)\n\nCandidato 2:\n  Código SAP   : 1006604\n  Produto      : CLORIDRATO DE CIPROFLOXACINO\n  Apresentação : CLOR CIPROFLOXACINO 500MG BLX14\n  Princípio    : CLORIDRATO DE CIPROFLOXACINO MONOIDRATADO\n  Score híbrido: 0.091 (estrut=0.130 / tfidf=0.000)\n\nCandidato 3:\n  Código SAP   : 1006605\n  Produto      : CLORIDRATO DE CIPROFLOXACINO\n  Apresentação : CLOR CIPROFLOXACINO 500MG BLX6\n  Princípio    : CLORIDRATO DE CIPROFLOXACINO MONOIDRATADO\n  Score híbrido: 0.091 (estrut=0.130 / tfidf=0.000)\n\n## REGRAS\n1. Escolha o candidato que melhor corresponde à linha do pedido\n2. Se nenhum candidato for adequado, use null para o código\n3. A quantidade deve ser um número inteiro (padrão 1 se não informada)\n4. A justificativa deve ser curta (máximo 15 palavras)\n5. Responda APENAS com o JSON abaixo, sem explicações, sem markdown\n\n## FORMATO DE RESPOSTA (JSON puro, sem ```):\n{\n  \"codigo\": \"XXXXXXX\",\n  \"nome_produto\": \"NOME DO PRODUTO\",\n  \"quantidade\": 0,\n  \"confianca\": \"alta|media|baixa\",\n  \"justificativa\": \"motivo da escolha em poucas palavras\"\n}"
+      }
+    ]
+  },
+  "por_codigo": {
+    "cliente": {
+      "tipo": "PF",
+      "uf": "não informada"
+    },
+    "itens": [
+      {
+        "produto": "ACCUVIT",
+        "apresentacao": "ACCUVIT COMREV FRX30",
+        "codigo_sap": "1000001",
+        "principio_ativo": "POLIVITAMÍNICO; POLIMINERAL",
+        "quantidade": 10,
+        "preco_unitario": 108.52,
+        "preco_total": 1085.2,
+        "confianca": "alta",
+        "justificativa": "O código SAP do candidato corresponde exatamente ao código informado na linha do pedido."
+      },
+      {
+        "produto": "ACEBROFILINA",
+        "apresentacao": "ACEBROFILINA 25MG XPE FR PETX120ML",
+        "codigo_sap": "1003649",
+        "principio_ativo": "ACEBROFILINA",
+        "quantidade": 20,
+        "preco_unitario": 22.2,
+        "preco_total": 444.0,
+        "confianca": "alta",
+        "justificativa": "O código 1003649 corresponde exatamente ao produto solicitado na linha do pedido."
+      },
+      {
+        "produto": "ACEBROFILINA",
+        "apresentacao": "ACEBROFILINA 25MG XPE FR PETX120ML",
+        "codigo_sap": "1006490",
+        "principio_ativo": "ACEBROFILINA",
+        "quantidade": 30,
+        "preco_unitario": 22.2,
+        "preco_total": 666.0,
+        "confianca": "alta",
+        "justificativa": "O código 1006490 corresponde exatamente ao produto na linha do pedido."
+      },
+      {
+        "produto": "ACEBROFILINA",
+        "apresentacao": "ACEBROFILINA 50MG XPE FR PETX120ML",
+        "codigo_sap": "1003648",
+        "principio_ativo": "ACEBROFILINA",
+        "quantidade": 40,
+        "preco_unitario": 31.37,
+        "preco_total": 1254.8,
+        "confianca": "alta",
+        "justificativa": "O código 1003648 foi encontrado e a quantidade foi extraída da linha do pedido."
+      }
+    ],
+    "total": 3450.0,
+    "prompts_usados": [
+      {
+        "linha": "10x 1000001",
+        "prompt": "Você é um assistente especializado em farmácia e medicamentos.\nSua única função é identificar o produto correto em um pedido e extrair a quantidade.\n\n## LINHA DO PEDIDO\n\"10x 1000001\"\n\n## CANDIDATOS ENCONTRADOS PELA BUSCA\nCandidato 1:\n  Código SAP   : 1000001\n  Produto      : ACCUVIT\n  Apresentação : ACCUVIT COMREV FRX30\n  Princípio    : POLIVITAMÍNICO; POLIMINERAL\n  Score híbrido: 0.816 (estrut=1.000 / tfidf=0.386)\n\n## REGRAS\n1. Escolha o candidato que melhor corresponde à linha do pedido\n2. Se nenhum candidato for adequado, use null para o código\n3. A quantidade deve ser um número inteiro (padrão 1 se não informada)\n4. A justificativa deve ser curta (máximo 15 palavras)\n5. Responda APENAS com o JSON abaixo, sem explicações, sem markdown\n\n## FORMATO DE RESPOSTA (JSON puro, sem ```):\n{\n  \"codigo\": \"XXXXXXX\",\n  \"nome_produto\": \"NOME DO PRODUTO\",\n  \"quantidade\": 0,\n  \"confianca\": \"alta|media|baixa\",\n  \"justificativa\": \"motivo da escolha em poucas palavras\"\n}"
+      },
+      {
+        "linha": "20x 1003649",
+        "prompt": "Você é um assistente especializado em farmácia e medicamentos.\nSua única função é identificar o produto correto em um pedido e extrair a quantidade.\n\n## LINHA DO PEDIDO\n\"20x 1003649\"\n\n## CANDIDATOS ENCONTRADOS PELA BUSCA\nCandidato 1:\n  Código SAP   : 1003649\n  Produto      : ACEBROFILINA\n  Apresentação : ACEBROFILINA 25MG XPE FR PETX120ML\n  Princípio    : ACEBROFILINA\n  Score híbrido: 0.832 (estrut=1.000 / tfidf=0.442)\n\n## REGRAS\n1. Escolha o candidato que melhor corresponde à linha do pedido\n2. Se nenhum candidato for adequado, use null para o código\n3. A quantidade deve ser um número inteiro (padrão 1 se não informada)\n4. A justificativa deve ser curta (máximo 15 palavras)\n5. Responda APENAS com o JSON abaixo, sem explicações, sem markdown\n\n## FORMATO DE RESPOSTA (JSON puro, sem ```):\n{\n  \"codigo\": \"XXXXXXX\",\n  \"nome_produto\": \"NOME DO PRODUTO\",\n  \"quantidade\": 0,\n  \"confianca\": \"alta|media|baixa\",\n  \"justificativa\": \"motivo da escolha em poucas palavras\"\n}"
+      },
+      {
+        "linha": "30x 1006490",
+        "prompt": "Você é um assistente especializado em farmácia e medicamentos.\nSua única função é identificar o produto correto em um pedido e extrair a quantidade.\n\n## LINHA DO PEDIDO\n\"30x 1006490\"\n\n## CANDIDATOS ENCONTRADOS PELA BUSCA\nCandidato 1:\n  Código SAP   : 1006490\n  Produto      : ACEBROFILINA\n  Apresentação : ACEBROFILINA 25MG XPE FR PETX120ML\n  Princípio    : ACEBROFILINA\n  Score híbrido: 0.833 (estrut=1.000 / tfidf=0.442)\n\n## REGRAS\n1. Escolha o candidato que melhor corresponde à linha do pedido\n2. Se nenhum candidato for adequado, use null para o código\n3. A quantidade deve ser um número inteiro (padrão 1 se não informada)\n4. A justificativa deve ser curta (máximo 15 palavras)\n5. Responda APENAS com o JSON abaixo, sem explicações, sem markdown\n\n## FORMATO DE RESPOSTA (JSON puro, sem ```):\n{\n  \"codigo\": \"XXXXXXX\",\n  \"nome_produto\": \"NOME DO PRODUTO\",\n  \"quantidade\": 0,\n  \"confianca\": \"alta|media|baixa\",\n  \"justificativa\": \"motivo da escolha em poucas palavras\"\n}"
+      },
+      {
+        "linha": "40x 1003648",
+        "prompt": "Você é um assistente especializado em farmácia e medicamentos.\nSua única função é identificar o produto correto em um pedido e extrair a quantidade.\n\n## LINHA DO PEDIDO\n\"40x 1003648\"\n\n## CANDIDATOS ENCONTRADOS PELA BUSCA\nCandidato 1:\n  Código SAP   : 1003648\n  Produto      : ACEBROFILINA\n  Apresentação : ACEBROFILINA 50MG XPE FR PETX120ML\n  Princípio    : ACEBROFILINA\n  Score híbrido: 0.833 (estrut=1.000 / tfidf=0.442)\n\n## REGRAS\n1. Escolha o candidato que melhor corresponde à linha do pedido\n2. Se nenhum candidato for adequado, use null para o código\n3. A quantidade deve ser um número inteiro (padrão 1 se não informada)\n4. A justificativa deve ser curta (máximo 15 palavras)\n5. Responda APENAS com o JSON abaixo, sem explicações, sem markdown\n\n## FORMATO DE RESPOSTA (JSON puro, sem ```):\n{\n  \"codigo\": \"XXXXXXX\",\n  \"nome_produto\": \"NOME DO PRODUTO\",\n  \"quantidade\": 0,\n  \"confianca\": \"alta|media|baixa\",\n  \"justificativa\": \"motivo da escolha em poucas palavras\"\n}"
+      }
+    ]
+  },
+  "por_principio_ativo": {
+    "cliente": {
+      "tipo": "PF",
+      "uf": "não informada"
+    },
+    "itens": [
+      {
+        "produto": "ANDANTOL",
+        "apresentacao": "ANDANTOL GEL BGX40G",
+        "codigo_sap": "1000519",
+        "principio_ativo": "CLORIDRATO DE ISOTIPENDIL",
+        "quantidade": 10,
+        "preco_unitario": 16.85,
+        "preco_total": 168.5,
+        "confianca": "alta",
+        "justificativa": "O Candidato 1 corresponde perfeitamente ao princípio ativo e possui o maior score."
+      },
+      {
+        "produto": "RACECADOTRILA",
+        "apresentacao": "RACECADOTRILA 100MG CAP BLX9",
+        "codigo_sap": "1006611",
+        "principio_ativo": "RACECADOTRILA",
+        "quantidade": 20,
+        "preco_unitario": 26.52,
+        "preco_total": 530.4,
+        "confianca": "alta",
+        "justificativa": "match direto por score alto"
+      },
+      {
+        "produto": "BONAR",
+        "apresentacao": "BONAR 15U INJ CTX1",
+        "codigo_sap": "1006829",
+        "principio_ativo": "SULFATO DE BLEOMICINA",
+        "quantidade": 30,
+        "preco_unitario": 0.0,
+        "preco_total": 0.0,
+        "confianca": "alta",
+        "justificativa": "O princípio ativo (SULFATO DE BLEOMICINA) corresponde exatamente ao pedido."
+      },
+      {
+        "produto": "GERIATON",
+        "apresentacao": "GERIATON COMREV FRX30",
+        "codigo_sap": "1000180",
+        "principio_ativo": "PANAX GINSENG; ASSOCIAÇÕES",
+        "quantidade": 40,
+        "preco_unitario": 60.36,
+        "preco_total": 2414.4,
+        "confianca": "alta",
+        "justificativa": "O candidato 1 é o único que corresponde exatamente ao princípio ativo (PANAX GINSENG; ASSOCIAÇÕES)."
+      }
+    ],
+    "total": 3113.3,
+    "prompts_usados": [
+      {
+        "linha": "CLORIDRATO DE ISOTIPENDIL x10",
+        "prompt": "Você é um assistente especializado em farmácia e medicamentos.\nSua única função é identificar o produto correto em um pedido e extrair a quantidade.\n\n## LINHA DO PEDIDO\n\"CLORIDRATO DE ISOTIPENDIL x10\"\n\n## CANDIDATOS ENCONTRADOS PELA BUSCA\nCandidato 1:\n  Código SAP   : 1000519\n  Produto      : ANDANTOL\n  Apresentação : ANDANTOL GEL BGX40G\n  Princípio    : CLORIDRATO DE ISOTIPENDIL\n  Score híbrido: 0.820 (estrut=0.900 / tfidf=0.633)\n\nCandidato 2:\n  Código SAP   : 1006604\n  Produto      : CLORIDRATO DE CIPROFLOXACINO\n  Apresentação : CLOR CIPROFLOXACINO 500MG BLX14\n  Princípio    : CLORIDRATO DE CIPROFLOXACINO MONOIDRATADO\n  Score híbrido: 0.493 (estrut=0.650 / tfidf=0.126)\n\nCandidato 3:\n  Código SAP   : 1004548\n  Produto      : CLORIDRATO DE CIPROFLOXACINO\n  Apresentação : CLOR CIPROFLOXACINO 500MG BLX14\n  Princípio    : CLORIDRATO DE CIPROFLOXACINO MONOIDRATADO\n  Score híbrido: 0.455 (estrut=0.650 / tfidf=0.000)\n\n## REGRAS\n1. Escolha o candidato que melhor corresponde à linha do pedido\n2. Se nenhum candidato for adequado, use null para o código\n3. A quantidade deve ser um número inteiro (padrão 1 se não informada)\n4. A justificativa deve ser curta (máximo 15 palavras)\n5. Responda APENAS com o JSON abaixo, sem explicações, sem markdown\n\n## FORMATO DE RESPOSTA (JSON puro, sem ```):\n{\n  \"codigo\": \"XXXXXXX\",\n  \"nome_produto\": \"NOME DO PRODUTO\",\n  \"quantidade\": 0,\n  \"confianca\": \"alta|media|baixa\",\n  \"justificativa\": \"motivo da escolha em poucas palavras\"\n}"
+      },
+      {
+        "linha": "SULFATO DE BLEOMICINA x30",
+        "prompt": "Você é um assistente especializado em farmácia e medicamentos.\nSua única função é identificar o produto correto em um pedido e extrair a quantidade.\n\n## LINHA DO PEDIDO\n\"SULFATO DE BLEOMICINA x30\"\n\n## CANDIDATOS ENCONTRADOS PELA BUSCA\nCandidato 1:\n  Código SAP   : 1006829\n  Produto      : BONAR\n  Apresentação : BONAR 15U INJ CTX1\n  Princípio    : SULFATO DE BLEOMICINA\n  Score híbrido: 0.821 (estrut=0.900 / tfidf=0.635)\n\nCandidato 2:\n  Código SAP   : 1004548\n  Produto      : CLORIDRATO DE CIPROFLOXACINO\n  Apresentação : CLOR CIPROFLOXACINO 500MG BLX14\n  Princípio    : CLORIDRATO DE CIPROFLOXACINO MONOIDRATADO\n  Score híbrido: 0.159 (estrut=0.227 / tfidf=0.000)\n\nCandidato 3:\n  Código SAP   : 1006604\n  Produto      : CLORIDRATO DE CIPROFLOXACINO\n  Apresentação : CLOR CIPROFLOXACINO 500MG BLX14\n  Princípio    : CLORIDRATO DE CIPROFLOXACINO MONOIDRATADO\n  Score híbrido: 0.159 (estrut=0.227 / tfidf=0.000)\n\n## REGRAS\n1. Escolha o candidato que melhor corresponde à linha do pedido\n2. Se nenhum candidato for adequado, use null para o código\n3. A quantidade deve ser um número inteiro (padrão 1 se não informada)\n4. A justificativa deve ser curta (máximo 15 palavras)\n5. Responda APENAS com o JSON abaixo, sem explicações, sem markdown\n\n## FORMATO DE RESPOSTA (JSON puro, sem ```):\n{\n  \"codigo\": \"XXXXXXX\",\n  \"nome_produto\": \"NOME DO PRODUTO\",\n  \"quantidade\": 0,\n  \"confianca\": \"alta|media|baixa\",\n  \"justificativa\": \"motivo da escolha em poucas palavras\"\n}"
+      },
+      {
+        "linha": "PANAX GINSENG; ASSOCIAÇÕES x40",
+        "prompt": "Você é um assistente especializado em farmácia e medicamentos.\nSua única função é identificar o produto correto em um pedido e extrair a quantidade.\n\n## LINHA DO PEDIDO\n\"PANAX GINSENG; ASSOCIAÇÕES x40\"\n\n## CANDIDATOS ENCONTRADOS PELA BUSCA\nCandidato 1:\n  Código SAP   : 1000180\n  Produto      : GERIATON\n  Apresentação : GERIATON COMREV FRX30\n  Princípio    : PANAX GINSENG; ASSOCIAÇÕES\n  Score híbrido: 0.868 (estrut=0.900 / tfidf=0.794)\n\nCandidato 2:\n  Código SAP   : 1000365\n  Produto      : COMBIRON\n  Apresentação : COMBIRON FOLICO COMR BLX45\n  Princípio    : FERROCARBONILA; ASSOCIAÇÕES\n  Score híbrido: 0.493 (estrut=0.600 / tfidf=0.243)\n\nCandidato 3:\n  Código SAP   : 1000725\n  Produto      : COMBIRON\n  Apresentação : COMBIRON SUSOR FRX120ML (NF)\n  Princípio    : GLICINATO FÉRRICO; ASSOCIAÇÕES\n  Score híbrido: 0.487 (estrut=0.600 / tfidf=0.225)\n\n## REGRAS\n1. Escolha o candidato que melhor corresponde à linha do pedido\n2. Se nenhum candidato for adequado, use null para o código\n3. A quantidade deve ser um número inteiro (padrão 1 se não informada)\n4. A justificativa deve ser curta (máximo 15 palavras)\n5. Responda APENAS com o JSON abaixo, sem explicações, sem markdown\n\n## FORMATO DE RESPOSTA (JSON puro, sem ```):\n{\n  \"codigo\": \"XXXXXXX\",\n  \"nome_produto\": \"NOME DO PRODUTO\",\n  \"quantidade\": 0,\n  \"confianca\": \"alta|media|baixa\",\n  \"justificativa\": \"motivo da escolha em poucas palavras\"\n}"
+      }
+    ]
+  }
+}

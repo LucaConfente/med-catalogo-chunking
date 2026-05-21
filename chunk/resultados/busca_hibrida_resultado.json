@@ -1,0 +1,612 @@
+{
+  "configuracao": {
+    "alpha_estruturado": 0.7,
+    "alpha_tfidf": 0.3,
+    "total_chunks": 981,
+    "total_testes": 30
+  },
+  "acuracia": {
+    "hibrido_%": 100.0,
+    "so_estruturado_%": 100.0,
+    "so_tfidf_%": 96.7,
+    "acertos_hibrido": 30,
+    "acertos_so_estruturado": 30,
+    "acertos_so_tfidf": 29
+  },
+  "analise_ganhos": {
+    "hibrido_ganhou_sobre_estruturado": 0,
+    "hibrido_ganhou_sobre_tfidf": 1,
+    "tfidf_contribuiu_para_hibrido": 0
+  },
+  "detalhes": [
+    {
+      "caso": "nome_ACICLOVIR 200MG COM BLX25",
+      "tipo": "nome",
+      "query": "ACICLOVIR 200MG COM BLX25",
+      "esperado": [
+        "1006449",
+        "1005119",
+        "1006459",
+        "1001751"
+      ],
+      "hibrido_codigo": "1006459",
+      "hibrido_produto": "ACICLOVIR",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.6669,
+      "estrut_codigo": "1005119",
+      "estrut_acerto": true,
+      "estrut_score": 0.65,
+      "tfidf_codigo": "1006459",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.7062
+    },
+    {
+      "caso": "nome_ALENIA 12/400MCG POINAL CAP FR",
+      "tipo": "nome",
+      "query": "ALENIA 12/400MCG POINAL CAP FRX60+INAL",
+      "esperado": [
+        "1006409",
+        "1006412",
+        "1006376",
+        "1000309",
+        "1006368",
+        "1006328",
+        "1002219",
+        "1006413",
+        "1005502",
+        "1002220",
+        "1006410",
+        "1000310",
+        "1006373",
+        "1006375"
+      ],
+      "hibrido_codigo": "1005502",
+      "hibrido_produto": "ALENIA",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.455,
+      "estrut_codigo": "1005502",
+      "estrut_acerto": true,
+      "estrut_score": 0.65,
+      "tfidf_codigo": "1006368",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.482
+    },
+    {
+      "caso": "nome_BIOMAG 15MG CAP BLX30 (B2)",
+      "tipo": "nome",
+      "query": "BIOMAG 15MG CAP BLX30 (B2)",
+      "esperado": [
+        "1002589",
+        "1005439",
+        "1002588",
+        "1005440"
+      ],
+      "hibrido_codigo": "1002588",
+      "hibrido_produto": "BIOMAG",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.455,
+      "estrut_codigo": "1002588",
+      "estrut_acerto": true,
+      "estrut_score": 0.65,
+      "tfidf_codigo": "1002589",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.5605
+    },
+    {
+      "caso": "nome_ACCUVIT COMREV FRX30",
+      "tipo": "nome",
+      "query": "ACCUVIT COMREV FRX30",
+      "esperado": [
+        "1000001"
+      ],
+      "hibrido_codigo": "1000001",
+      "hibrido_produto": "ACCUVIT",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.6187,
+      "estrut_codigo": "1000001",
+      "estrut_acerto": true,
+      "estrut_score": 0.65,
+      "tfidf_codigo": "1000001",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.5457
+    },
+    {
+      "caso": "nome_ANDANTOL",
+      "tipo": "nome",
+      "query": "ANDANTOL",
+      "esperado": [
+        "1000519"
+      ],
+      "hibrido_codigo": "1000519",
+      "hibrido_produto": "ANDANTOL",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.8503,
+      "estrut_codigo": "1000519",
+      "estrut_acerto": true,
+      "estrut_score": 0.95,
+      "tfidf_codigo": "1000519",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.6178
+    },
+    {
+      "caso": "nome_AVIDE",
+      "tipo": "nome",
+      "query": "AVIDE",
+      "esperado": [
+        "1004612",
+        "1006611"
+      ],
+      "hibrido_codigo": "1004612",
+      "hibrido_produto": "AVIDE",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.8777,
+      "estrut_codigo": "1004612",
+      "estrut_acerto": true,
+      "estrut_score": 0.95,
+      "tfidf_codigo": "1004612",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.7091
+    },
+    {
+      "caso": "nome_BONAR",
+      "tipo": "nome",
+      "query": "BONAR",
+      "esperado": [
+        "1006829"
+      ],
+      "hibrido_codigo": "1006829",
+      "hibrido_produto": "BONAR",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.842,
+      "estrut_codigo": "1006829",
+      "estrut_acerto": true,
+      "estrut_score": 0.95,
+      "tfidf_codigo": "1006829",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.5901
+    },
+    {
+      "caso": "nome_GERIATON",
+      "tipo": "nome",
+      "query": "GERIATON",
+      "esperado": [
+        "1000180"
+      ],
+      "hibrido_codigo": "1000180",
+      "hibrido_produto": "GERIATON",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.8105,
+      "estrut_codigo": "1000180",
+      "estrut_acerto": true,
+      "estrut_score": 0.95,
+      "tfidf_codigo": "1000180",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.4851
+    },
+    {
+      "caso": "nome_parcial_ACICLOVIR 200MG",
+      "tipo": "nome_parcial",
+      "query": "ACICLOVIR 200MG",
+      "esperado": [
+        "1006449",
+        "1005119",
+        "1006459",
+        "1001751"
+      ],
+      "hibrido_codigo": "1006459",
+      "hibrido_produto": "ACICLOVIR",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.6874,
+      "estrut_codigo": "1005119",
+      "estrut_acerto": true,
+      "estrut_score": 0.65,
+      "tfidf_codigo": "1006459",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.7745
+    },
+    {
+      "caso": "nome_parcial_BIOMAG 15MG",
+      "tipo": "nome_parcial",
+      "query": "BIOMAG 15MG",
+      "esperado": [
+        "1002589",
+        "1005439",
+        "1002588",
+        "1005440"
+      ],
+      "hibrido_codigo": "1002588",
+      "hibrido_produto": "BIOMAG",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.455,
+      "estrut_codigo": "1002588",
+      "estrut_acerto": true,
+      "estrut_score": 0.65,
+      "tfidf_codigo": "1002589",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.5625
+    },
+    {
+      "caso": "nome_informal_aciclovir comprimido 200mg",
+      "tipo": "nome_informal",
+      "query": "aciclovir comprimido 200mg",
+      "esperado": [
+        "1006449",
+        "1005119",
+        "1006459",
+        "1001751"
+      ],
+      "hibrido_codigo": "1006459",
+      "hibrido_produto": "ACICLOVIR",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.6831,
+      "estrut_codigo": "1005119",
+      "estrut_acerto": true,
+      "estrut_score": 0.65,
+      "tfidf_codigo": "1006459",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.7604
+    },
+    {
+      "caso": "nome_informal_accuvit comprimido",
+      "tipo": "nome_informal",
+      "query": "accuvit comprimido",
+      "esperado": [
+        "1000001"
+      ],
+      "hibrido_codigo": "1000001",
+      "hibrido_produto": "ACCUVIT",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.6208,
+      "estrut_codigo": "1000001",
+      "estrut_acerto": true,
+      "estrut_score": 0.65,
+      "tfidf_codigo": "1000001",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.5527
+    },
+    {
+      "caso": "nome_informal_andantol gel",
+      "tipo": "nome_informal",
+      "query": "andantol gel",
+      "esperado": [
+        "1000519"
+      ],
+      "hibrido_codigo": "1000519",
+      "hibrido_produto": "ANDANTOL",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.6403,
+      "estrut_codigo": "1000519",
+      "estrut_acerto": true,
+      "estrut_score": 0.65,
+      "tfidf_codigo": "1000519",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.6178
+    },
+    {
+      "caso": "nome_informal_biomag capsula",
+      "tipo": "nome_informal",
+      "query": "biomag capsula",
+      "esperado": [
+        "1002589",
+        "1005439",
+        "1002588",
+        "1005440"
+      ],
+      "hibrido_codigo": "1002588",
+      "hibrido_produto": "BIOMAG",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.6286,
+      "estrut_codigo": "1002588",
+      "estrut_acerto": true,
+      "estrut_score": 0.65,
+      "tfidf_codigo": "1002588",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.5786
+    },
+    {
+      "caso": "codigo_1000001",
+      "tipo": "codigo",
+      "query": "1000001",
+      "esperado": [
+        "1000001"
+      ],
+      "hibrido_codigo": "1000001",
+      "hibrido_produto": "ACCUVIT",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.8157,
+      "estrut_codigo": "1000001",
+      "estrut_acerto": true,
+      "estrut_score": 1.0,
+      "tfidf_codigo": "1000001",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.3856
+    },
+    {
+      "caso": "codigo_1003649",
+      "tipo": "codigo",
+      "query": "1003649",
+      "esperado": [
+        "1003649"
+      ],
+      "hibrido_codigo": "1003649",
+      "hibrido_produto": "ACEBROFILINA",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.8325,
+      "estrut_codigo": "1003649",
+      "estrut_acerto": true,
+      "estrut_score": 1.0,
+      "tfidf_codigo": "1003649",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.4417
+    },
+    {
+      "caso": "codigo_1006490",
+      "tipo": "codigo",
+      "query": "1006490",
+      "esperado": [
+        "1006490"
+      ],
+      "hibrido_codigo": "1006490",
+      "hibrido_produto": "ACEBROFILINA",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.8327,
+      "estrut_codigo": "1006490",
+      "estrut_acerto": true,
+      "estrut_score": 1.0,
+      "tfidf_codigo": "1006490",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.4423
+    },
+    {
+      "caso": "codigo_1003648",
+      "tipo": "codigo",
+      "query": "1003648",
+      "esperado": [
+        "1003648"
+      ],
+      "hibrido_codigo": "1003648",
+      "hibrido_produto": "ACEBROFILINA",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.8325,
+      "estrut_codigo": "1003648",
+      "estrut_acerto": true,
+      "estrut_score": 1.0,
+      "tfidf_codigo": "1003648",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.4418
+    },
+    {
+      "caso": "codigo_1000519",
+      "tipo": "codigo",
+      "query": "1000519",
+      "esperado": [
+        "1000519"
+      ],
+      "hibrido_codigo": "1000519",
+      "hibrido_produto": "ANDANTOL",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.8236,
+      "estrut_codigo": "1000519",
+      "estrut_acerto": true,
+      "estrut_score": 1.0,
+      "tfidf_codigo": "1000519",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.4119
+    },
+    {
+      "caso": "principio_CLORIDRATO DE ISOTIPENDIL",
+      "tipo": "principio",
+      "query": "CLORIDRATO DE ISOTIPENDIL",
+      "esperado": [
+        "1000519"
+      ],
+      "hibrido_codigo": "1000519",
+      "hibrido_produto": "ANDANTOL",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.8198,
+      "estrut_codigo": "1000519",
+      "estrut_acerto": true,
+      "estrut_score": 0.9,
+      "tfidf_codigo": "1000519",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.6327
+    },
+    {
+      "caso": "principio_RACECADOTRILA",
+      "tipo": "principio",
+      "query": "RACECADOTRILA",
+      "esperado": [
+        "1004612",
+        "1006611"
+      ],
+      "hibrido_codigo": "1006611",
+      "hibrido_produto": "RACECADOTRILA",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.9315,
+      "estrut_codigo": "1006611",
+      "estrut_acerto": true,
+      "estrut_score": 0.95,
+      "tfidf_codigo": "1006611",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.8884
+    },
+    {
+      "caso": "principio_SULFATO DE BLEOMICINA",
+      "tipo": "principio",
+      "query": "SULFATO DE BLEOMICINA",
+      "esperado": [
+        "1006829"
+      ],
+      "hibrido_codigo": "1006829",
+      "hibrido_produto": "BONAR",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.8205,
+      "estrut_codigo": "1006829",
+      "estrut_acerto": true,
+      "estrut_score": 0.9,
+      "tfidf_codigo": "1006829",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.635
+    },
+    {
+      "caso": "principio_PANAX GINSENG; ASSOCIAÇÕES",
+      "tipo": "principio",
+      "query": "PANAX GINSENG; ASSOCIAÇÕES",
+      "esperado": [
+        "1000180"
+      ],
+      "hibrido_codigo": "1000180",
+      "hibrido_produto": "GERIATON",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.8682,
+      "estrut_codigo": "1000180",
+      "estrut_acerto": true,
+      "estrut_score": 0.9,
+      "tfidf_codigo": "1000180",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.7941
+    },
+    {
+      "caso": "principio_ACEBROFILINA",
+      "tipo": "principio",
+      "query": "ACEBROFILINA",
+      "esperado": [
+        "1003648",
+        "1006496",
+        "1000211",
+        "1006490",
+        "1003649"
+      ],
+      "hibrido_codigo": "1006490",
+      "hibrido_produto": "ACEBROFILINA",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.9214,
+      "estrut_codigo": "1003649",
+      "estrut_acerto": true,
+      "estrut_score": 0.95,
+      "tfidf_codigo": "1006496",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.8549
+    },
+    {
+      "caso": "principio_ACICLOVIR",
+      "tipo": "principio",
+      "query": "ACICLOVIR",
+      "esperado": [
+        "1006449",
+        "1005119",
+        "1006459",
+        "1001751"
+      ],
+      "hibrido_codigo": "1006459",
+      "hibrido_produto": "ACICLOVIR",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.9254,
+      "estrut_codigo": "1005119",
+      "estrut_acerto": true,
+      "estrut_score": 0.95,
+      "tfidf_codigo": "1006459",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.868
+    },
+    {
+      "caso": "principio_BUDESONIDA",
+      "tipo": "principio",
+      "query": "BUDESONIDA",
+      "esperado": [
+        "1006409",
+        "1006368",
+        "1006328",
+        "1002219",
+        "1005502",
+        "1002220",
+        "1006410",
+        "1006373",
+        "1000610"
+      ],
+      "hibrido_codigo": "1000610",
+      "hibrido_produto": "BUSONID NASAL",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.63,
+      "estrut_codigo": "1000610",
+      "estrut_acerto": true,
+      "estrut_score": 0.9,
+      "tfidf_codigo": "1006376",
+      "tfidf_acerto": false,
+      "tfidf_score": 0.3851
+    },
+    {
+      "caso": "principio_sem_prefixo_ISOTIPENDIL",
+      "tipo": "principio_sem_prefixo",
+      "query": "ISOTIPENDIL",
+      "esperado": [
+        "1000519"
+      ],
+      "hibrido_codigo": "1000519",
+      "hibrido_produto": "ANDANTOL",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.6053,
+      "estrut_codigo": "1000519",
+      "estrut_acerto": true,
+      "estrut_score": 0.6,
+      "tfidf_codigo": "1000519",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.6178
+    },
+    {
+      "caso": "principio_sem_prefixo_BLEOMICINA",
+      "tipo": "principio_sem_prefixo",
+      "query": "BLEOMICINA",
+      "esperado": [
+        "1006829"
+      ],
+      "hibrido_codigo": "1006829",
+      "hibrido_produto": "BONAR",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.737,
+      "estrut_codigo": "1006829",
+      "estrut_acerto": true,
+      "estrut_score": 0.8,
+      "tfidf_codigo": "1006829",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.5901
+    },
+    {
+      "caso": "principio_informal_racecadotrila",
+      "tipo": "principio_informal",
+      "query": "racecadotrila",
+      "esperado": [
+        "1004612",
+        "1006611"
+      ],
+      "hibrido_codigo": "1006611",
+      "hibrido_produto": "RACECADOTRILA",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.9315,
+      "estrut_codigo": "1006611",
+      "estrut_acerto": true,
+      "estrut_score": 0.95,
+      "tfidf_codigo": "1006611",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.8884
+    },
+    {
+      "caso": "principio_informal_ginseng",
+      "tipo": "principio_informal",
+      "query": "ginseng",
+      "esperado": [
+        "1000180"
+      ],
+      "hibrido_codigo": "1000180",
+      "hibrido_produto": "GERIATON",
+      "hibrido_acerto": true,
+      "hibrido_score": 0.5655,
+      "estrut_codigo": "1000180",
+      "estrut_acerto": true,
+      "estrut_score": 0.6,
+      "tfidf_codigo": "1000180",
+      "tfidf_acerto": true,
+      "tfidf_score": 0.4851
+    }
+  ]
+}

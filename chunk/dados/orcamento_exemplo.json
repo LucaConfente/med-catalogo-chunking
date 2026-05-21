@@ -1,0 +1,121 @@
+{
+  "mensagem_1_por_nome": {
+    "estrategia_busca": "Busca por nome comercial com tokenização e match de sinônimos",
+    "cliente": {
+      "nome": "JoseFarmacia",
+      "tipo": "PJ",
+      "uf": "RJ"
+    },
+    "itens": [
+      {
+        "produto": "ACICLOVIR",
+        "codigo": "1005119",
+        "principio_ativo": "ACICLOVIR",
+        "quantidade": 10,
+        "preco_unitario": 97.19,
+        "preco_total": 971.9
+      },
+      {
+        "produto": "ALENIA",
+        "codigo": "1005502",
+        "principio_ativo": "BUDESONIDA; FUMARATO DE FORMOTEROL",
+        "quantidade": 10,
+        "preco_unitario": 119.18,
+        "preco_total": 1191.8
+      },
+      {
+        "produto": "BIOMAG",
+        "codigo": "1002588",
+        "principio_ativo": "CLORIDRATO DE SIBUTRAMINA",
+        "quantidade": 10,
+        "preco_unitario": 34.93,
+        "preco_total": 349.3
+      }
+    ],
+    "total": 2513.0
+  },
+  "mensagem_2_por_codigo": {
+    "estrategia_busca": "Busca exata por código SAP (após sanitizar notação científica)",
+    "cliente": {
+      "tipo": "PJ",
+      "uf": "não informada"
+    },
+    "itens": [
+      {
+        "produto": "ACCUVIT",
+        "codigo": "1000001",
+        "principio_ativo": "POLIVITAMÍNICO; POLIMINERAL",
+        "quantidade": 10,
+        "preco_unitario": 78.5,
+        "preco_total": 785.0
+      },
+      {
+        "produto": "ACEBROFILINA",
+        "codigo": "1003649",
+        "principio_ativo": "ACEBROFILINA",
+        "quantidade": 20,
+        "preco_unitario": 16.06,
+        "preco_total": 321.2
+      },
+      {
+        "produto": "ACEBROFILINA",
+        "codigo": "1006490",
+        "principio_ativo": "ACEBROFILINA",
+        "quantidade": 30,
+        "preco_unitario": 16.06,
+        "preco_total": 481.8
+      },
+      {
+        "produto": "ACEBROFILINA",
+        "codigo": "1003648",
+        "principio_ativo": "ACEBROFILINA",
+        "quantidade": 40,
+        "preco_unitario": 22.69,
+        "preco_total": 907.6
+      }
+    ],
+    "total": 2495.6
+  },
+  "mensagem_3_por_principio": {
+    "estrategia_busca": "Busca por princípio ativo com remoção de prefixos químicos e match em sinônimos",
+    "cliente": {
+      "tipo": "PJ",
+      "uf": "não informada"
+    },
+    "itens": [
+      {
+        "produto": "ANDANTOL",
+        "codigo": "1000519",
+        "principio_ativo": "CLORIDRATO DE ISOTIPENDIL",
+        "quantidade": 10,
+        "preco_unitario": 12.19,
+        "preco_total": 121.9
+      },
+      {
+        "produto": "AVIDE",
+        "codigo": "1004612",
+        "principio_ativo": "RACECADOTRILA",
+        "quantidade": 20,
+        "preco_unitario": 27.58,
+        "preco_total": 551.6
+      },
+      {
+        "produto": "BONAR",
+        "codigo": "1006829",
+        "principio_ativo": "SULFATO DE BLEOMICINA",
+        "quantidade": 30,
+        "preco_unitario": 278.26,
+        "preco_total": 8347.8
+      },
+      {
+        "produto": "GERIATON",
+        "codigo": "1000180",
+        "principio_ativo": "PANAX GINSENG; ASSOCIAÇÕES",
+        "quantidade": 40,
+        "preco_unitario": 43.66,
+        "preco_total": 1746.4
+      }
+    ],
+    "total": 10767.7
+  }
+}

@@ -1,0 +1,106 @@
+{
+    "por_nome": {
+        "itens": [
+            {
+                "produto": "ACICLOVIR",
+                "codigo": "1005119",
+                "quantidade": 0,
+                "preco_unitario": 97.19,
+                "preco_total": 0.0
+            },
+            {
+                "produto": "ALENIA",
+                "codigo": "1002219",
+                "quantidade": 10,
+                "preco_unitario": 94.43,
+                "preco_total": 944.3
+            },
+            {
+                "produto": "BIOMAG",
+                "codigo": "1002589",
+                "quantidade": 0,
+                "preco_unitario": 37.08,
+                "preco_total": 0.0
+            }
+        ],
+        "cliente": {
+            "tipo": "PJ",
+            "uf": "RJ"
+        },
+        "total": 944.3
+    },
+    "por_codigo": {
+        "itens": [
+            {
+                "produto": "ACCUVIT",
+                "codigo": "1000001",
+                "quantidade": 10,
+                "preco_unitario": 108.52,
+                "preco_total": 1085.2
+            },
+            {
+                "produto": "ACEBROFILINA",
+                "codigo": "1003649",
+                "quantidade": 20,
+                "preco_unitario": 22.2,
+                "preco_total": 444.0
+            },
+            {
+                "produto": "ACEBROFILINA",
+                "codigo": "1006490",
+                "quantidade": 30,
+                "preco_unitario": 22.2,
+                "preco_total": 666.0
+            },
+            {
+                "produto": "ACEBROFILINA",
+                "codigo": "1003648",
+                "quantidade": 40,
+                "preco_unitario": 31.37,
+                "preco_total": 1254.8
+            }
+        ],
+        "cliente": {
+            "tipo": "PF",
+            "uf": "não informada"
+        },
+        "total": 3450.0
+    },
+    "por_principio_ativo": {
+        "itens": [
+            {
+                "produto": "ANDANTOL",
+                "codigo": "1000519",
+                "quantidade": 10,
+                "preco_unitario": 16.85,
+                "preco_total": 168.5
+            },
+            {
+                "produto": "RACECADOTRILA",
+                "codigo": "1006611",
+                "quantidade": 20,
+                "preco_unitario": 26.52,
+                "preco_total": 530.4
+            },
+            {
+                "produto": "BONAR",
+                "codigo": "1006829",
+                "quantidade": 30,
+                "preco_unitario": 0.0,
+                "preco_total": 0.0
+            },
+            {
+                "produto": "GERIATON",
+                "codigo": "1000180",
+                "quantidade": 40,
+                "preco_unitario": 60.36,
+                "preco_total": 2414.4
+            }
+        ],
+        "cliente": {
+            "tipo": "PF",
+            "uf": "não informada"
+        },
+        "total": 3113.3
+    }
+}

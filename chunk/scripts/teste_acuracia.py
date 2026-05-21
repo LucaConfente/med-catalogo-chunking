@@ -390,8 +390,9 @@ def gerar_relatorio(resultados):
 # ══════════════════════════════════════════════════════════════════
 
 if __name__ == "__main__":
-    pasta       = os.path.dirname(os.path.abspath(__file__))
-    chunks_path = os.path.join(pasta, "chunks_catalogo.json")
+    RAIZ        = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    chunks_path = os.path.join(RAIZ, "dados",      "chunks_catalogo.json")
+    out_path    = os.path.join(RAIZ, "resultados", "resultado_testes.json")
 
     if not os.path.exists(chunks_path):
         print("❌ chunks_catalogo.json não encontrado! Rode primeiro o chunking_catalogo.py")
@@ -407,7 +408,7 @@ if __name__ == "__main__":
     relatorio  = gerar_relatorio(resultados)
 
     # Salva JSON completo
-    out_path = os.path.join(pasta, "resultado_testes.json")
+    out_path = os.path.join(RAIZ, "resultados", "resultado_testes.json")
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(relatorio, f, ensure_ascii=False, indent=2)
 
